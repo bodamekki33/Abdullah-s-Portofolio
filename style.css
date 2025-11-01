@@ -1,0 +1,90 @@
+*{
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(90deg, #dbf2f5, #fdeed2);
+}
+div {
+  display: grid;
+  grid-template-rows: 3fr 1fr 1fr;
+  max-width: 500px;
+  min-width: 200px;
+  border: 40px;
+}
+div img {
+  width: 40%;
+  margin: auto;
+  height: 50%;
+}
+h1 {
+  color: rgba(28, 21, 32, 0.63);
+  font-family: Georgia, "Times New Roman", Times, serif;
+  text-align: center;
+}
+/*------------------------ Start of Navbar ---------------------------*/
+nav {
+  display: flex;
+  justify-content: center;
+  background-color: rgba(222, 184, 135, 0.425);
+  height: 50px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+  align-items: center;
+  font-weight: bolder;
+}
+nav a:hover {
+  background-color: rgb(122, 110, 110);
+  color: #333;
+  transition: color 0.7;
+  transition: background-color0.7;
+}
+.active {
+  background-color: rgb(138, 255, 206);
+  color: #333;
+  font-weight: bolder;
+  transition: color 0.7;
+  transition: background-color0.7;
+}
+@media (max-width: 400px) {
+  nav {
+    flex-direction: column;
+    height: 100px;
+  }
+}
+a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  height: 50px;
+}
+/*------------------------ End of Navbar ---------------------------*/
+#projects {
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+}
+footer {
+  background-color: rgb(222, 184, 135, 0.425);
+  height: 40px;
+  line-height: 40px;
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
